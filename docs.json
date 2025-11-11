@@ -100,6 +100,9 @@
       "href": "https://dashboard.mintlify.com"
     }
   },
+  "openapi": [
+    "api-reference/openapi.yaml"
+  ],
   "contextual": {
     "options": [
      "copy",
